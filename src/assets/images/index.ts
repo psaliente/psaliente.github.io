@@ -8,6 +8,7 @@ import appIconGeneric from '../images/app-icon-generic.svg';
 import appIconMobile from '../images/app-icon-mobile.svg';
 import appIconWeb from '../images/app-icon-web.svg';
 import azuredevopsSVG from '../images/azure-devops.svg';
+import birBadge from '../images/bir-badge.png';
 import bootstrapSVG from '../images/bootstrap.svg';
 import csharpSVG from '../images/C_sharp.svg';
 import cssSVG from '../images/css.svg';
@@ -47,6 +48,7 @@ export {
   appIconMobile,
   appIconWeb,
   azuredevopsSVG,
+  birBadge,
   bootstrapSVG,
   csharpSVG,
   cssSVG,

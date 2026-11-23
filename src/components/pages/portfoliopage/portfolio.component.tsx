@@ -8,6 +8,8 @@ import ProjectList from './projectList.component';
 import { NightModeToggle } from '../../buttons';
 import useGTag from '../../../hooks/useGTag.hook';
 import usePageTitle from '../../../hooks/usePageTitle.hook';
+import { birBadge } from '../../../assets/images';
+import { Section } from '../../containers';
 
 function PortfolioPage() {
   const { getProjects } = useProjectsService();
@@ -23,6 +25,11 @@ function PortfolioPage() {
       <ProgLangs />
       <ProgLibraries />
       <ProgTools />
+      <Section className="flex flex-col">
+        <Section.Content className="flex px-10 justify-center">
+          <img src={birBadge} alt="BIR Badge" />
+        </Section.Content>
+      </Section>
       <FooterComponent />
     </div>
   );
